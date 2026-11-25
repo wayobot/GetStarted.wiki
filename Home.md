@@ -12,7 +12,7 @@
 
 ---
 
-## Module 1: (Introduction to WAYOBOT)[https://github.com/wayobot/GetStarted/wiki/Introduction-to-WAYOBOT]
+## Module 1: [Introduction to WAYOBOT](https://github.com/wayobot/GetStarted/wiki/Introduction-to-WAYOBOT)
 
 **ทำความรู้จัก Chatbot และเริ่มสร้างระบบสนทนาตัวแรก**
 
